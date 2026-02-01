@@ -1,8 +1,10 @@
 {
   "type": "micro",
+  "name": "hello_bajjaa",
   "wake_word": "hello_bajjaa",
-  "model": "./hello_bajjaa.tflite",
   "version": 1,
+  "sample_rate": 16000,
+  "model": "./hello_bajjaa.tflite",
   "micro": {
     "probability_cutoff": 0.5,
     "sliding_window_average_size": 10
